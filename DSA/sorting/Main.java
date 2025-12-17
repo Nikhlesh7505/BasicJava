@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main{
+
+    public static void main(String[] args) {
+            Scanner sc=new Scanner(System.in);
+            int x,x1,x2;
+            System.out.println("================================");
+            for(int i=0;i<1;i++)
+            {
+                String s1=sc.next();
+                x=sc.nextInt();
+                //Complete this line
+                // x1=sc.nextInt();
+                // x2=sc.nextInt();
+                 System.out.printf("%-15s%03d%n", s1, x);
+            }
+            // System.out.println(s1+" "+x);
+            //System.out.println(s2+" "+x1);
+          //  System.out.println(s3+" "+x2);
+           
+            System.out.println("================================");
+
+    }
+}

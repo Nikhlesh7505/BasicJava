@@ -1,0 +1,33 @@
+package cons;
+
+class A
+{
+
+int a;
+string b;
+	
+A()
+{
+a=54;
+b="nikhilesh";
+
+
+}
+void show()
+{
+	System.out.println("a="+a+"b=  "+b);
+}
+}
+
+
+class con
+{
+
+	public static void main(String args[])
+	{
+		A r=new A();
+		r.show();
+	}
+
+
+}

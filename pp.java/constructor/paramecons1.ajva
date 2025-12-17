@@ -1,0 +1,23 @@
+class cons
+{
+	int a=8;
+	String s=";
+	boolean n;
+	
+	cons(int x,String y,boolean z)
+	{
+		a=x;
+		s=y;
+		n=z;
+		System.out.println(a+" \n"+s+"\n"+n);
+	}	
+}
+class paramecons1
+{
+	public static void main(String args[])
+	{
+		
+		cons r=new cons();
+		r.show();
+	}
+}
